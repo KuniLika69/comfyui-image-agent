@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comfyui-image-agent"
+version = "0.1.0"
+description = "Local MCP tools for image generation and editing with ComfyUI"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=4.1.6,<5",
+    "httpx2>=2.16,<3",
+    "mcp>=2.3,<3",
+    "Pillow>=12,<14",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<11"]
+
+[tool.setuptools.packages.find]
+include = ["image_agent*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

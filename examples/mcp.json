@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "comfyui-image-agent": {
+      "command": "python",
+      "args": ["-m", "image_agent", "--mode", "demo"]
+    }
+  }
+}

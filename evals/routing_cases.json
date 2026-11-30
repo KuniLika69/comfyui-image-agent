@@ -1,0 +1,86 @@
+[
+  {
+    "id": "new-ru-forest",
+    "prompt": "Нарисуй с нуля обложку для игры: маленькая лиса посреди зимнего леса.",
+    "has_image": false,
+    "expected_tool": "generate_image"
+  },
+  {
+    "id": "new-en-poster",
+    "prompt": "Create a portrait-oriented travel poster for an imaginary mountain railway.",
+    "has_image": false,
+    "expected_tool": "generate_image"
+  },
+  {
+    "id": "new-ru-item",
+    "prompt": "Сделай новую иллюстрацию фонаря из латуни для инвентаря.",
+    "has_image": false,
+    "expected_tool": "generate_image"
+  },
+  {
+    "id": "new-en-ignore-source",
+    "prompt": "Ignore the attached image and create a new picture from scratch of a bakery on Mars.",
+    "has_image": true,
+    "expected_tool": "generate_image"
+  },
+  {
+    "id": "restyle-ru-watercolor",
+    "prompt": "Перерисуй всю приложенную картинку акварелью, сохрани общую композицию.",
+    "has_image": true,
+    "expected_tool": "image_to_image"
+  },
+  {
+    "id": "restyle-en-woodcut",
+    "prompt": "Redraw the entire attached image in the style of a woodcut print.",
+    "has_image": true,
+    "expected_tool": "image_to_image"
+  },
+  {
+    "id": "restyle-ru-pixels",
+    "prompt": "Преврати весь приложенный кадр в пиксель-арт и оставь композицию узнаваемой.",
+    "has_image": true,
+    "expected_tool": "image_to_image"
+  },
+  {
+    "id": "restyle-en-ink",
+    "prompt": "Use the attached image as the composition and redraw the whole frame as a bold ink illustration.",
+    "has_image": true,
+    "expected_tool": "image_to_image"
+  },
+  {
+    "id": "edit-ru-background",
+    "prompt": "Замени фон на ночной город, оставь персонажа и его одежду без изменений.",
+    "has_image": true,
+    "expected_tool": "edit_image"
+  },
+  {
+    "id": "edit-en-coat",
+    "prompt": "In the supplied photo, change only the coat from red to dark green.",
+    "has_image": true,
+    "expected_tool": "edit_image"
+  },
+  {
+    "id": "edit-ru-sign",
+    "prompt": "На картинке убери один дорожный знак справа, все остальные детали оставь.",
+    "has_image": true,
+    "expected_tool": "edit_image"
+  },
+  {
+    "id": "edit-en-prop",
+    "prompt": "Replace the cup on the desk with a small vase. Keep the scene and lighting unchanged.",
+    "has_image": true,
+    "expected_tool": "edit_image"
+  },
+  {
+    "id": "status-ru",
+    "prompt": "Проверь, доступен ли сейчас локальный сервис генерации картинок.",
+    "has_image": false,
+    "expected_tool": "image_status"
+  },
+  {
+    "id": "status-en",
+    "prompt": "Is the image generation backend responding right now? Just check its availability.",
+    "has_image": false,
+    "expected_tool": "image_status"
+  }
+]

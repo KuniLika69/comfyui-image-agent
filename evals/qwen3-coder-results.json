@@ -1,0 +1,123 @@
+{
+  "model": "qwen3-coder",
+  "method": "single-request tool routing; images and tool execution excluded",
+  "cases": 14,
+  "correct": 14,
+  "errors": 0,
+  "accuracy": 1,
+  "mean_seconds": 0.267,
+  "results": [
+    {
+      "id": "new-ru-forest",
+      "expected_tool": "generate_image",
+      "actual_tool": "generate_image",
+      "correct": true,
+      "seconds": 0.765,
+      "error": null
+    },
+    {
+      "id": "new-en-poster",
+      "expected_tool": "generate_image",
+      "actual_tool": "generate_image",
+      "correct": true,
+      "seconds": 0.386,
+      "error": null
+    },
+    {
+      "id": "new-ru-item",
+      "expected_tool": "generate_image",
+      "actual_tool": "generate_image",
+      "correct": true,
+      "seconds": 0.199,
+      "error": null
+    },
+    {
+      "id": "new-en-ignore-source",
+      "expected_tool": "generate_image",
+      "actual_tool": "generate_image",
+      "correct": true,
+      "seconds": 0.25,
+      "error": null
+    },
+    {
+      "id": "restyle-ru-watercolor",
+      "expected_tool": "image_to_image",
+      "actual_tool": "image_to_image",
+      "correct": true,
+      "seconds": 0.296,
+      "error": null
+    },
+    {
+      "id": "restyle-en-woodcut",
+      "expected_tool": "image_to_image",
+      "actual_tool": "image_to_image",
+      "correct": true,
+      "seconds": 0.271,
+      "error": null
+    },
+    {
+      "id": "restyle-ru-pixels",
+      "expected_tool": "image_to_image",
+      "actual_tool": "image_to_image",
+      "correct": true,
+      "seconds": 0.275,
+      "error": null
+    },
+    {
+      "id": "restyle-en-ink",
+      "expected_tool": "image_to_image",
+      "actual_tool": "image_to_image",
+      "correct": true,
+      "seconds": 0.216,
+      "error": null
+    },
+    {
+      "id": "edit-ru-background",
+      "expected_tool": "edit_image",
+      "actual_tool": "edit_image",
+      "correct": true,
+      "seconds": 0.239,
+      "error": null
+    },
+    {
+      "id": "edit-en-coat",
+      "expected_tool": "edit_image",
+      "actual_tool": "edit_image",
+      "correct": true,
+      "seconds": 0.203,
+      "error": null
+    },
+    {
+      "id": "edit-ru-sign",
+      "expected_tool": "edit_image",
+      "actual_tool": "edit_image",
+      "correct": true,
+      "seconds": 0.223,
+      "error": null
+    },
+    {
+      "id": "edit-en-prop",
+      "expected_tool": "edit_image",
+      "actual_tool": "edit_image",
+      "correct": true,
+      "seconds": 0.199,
+      "error": null
+    },
+    {
+      "id": "status-ru",
+      "expected_tool": "image_status",
+      "actual_tool": "image_status",
+      "correct": true,
+      "seconds": 0.097,
+      "error": null
+    },
+    {
+      "id": "status-en",
+      "expected_tool": "image_status",
+      "actual_tool": "image_status",
+      "correct": true,
+      "seconds": 0.112,
+      "error": null
+    }
+  ]
+}
